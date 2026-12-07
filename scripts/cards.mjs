@@ -86,7 +86,7 @@ ${body}
 
 /**
  * Overview card: four headline numbers and a bar chart of contributions per year.
- * stats: { login, publicRepos, totalContributions, languageCount, organizations,
+ * stats: { login, publicRepos, totalContributions, languageCount,
  *          contributionsByYear: [{ year, total }] }
  */
 export function renderStatsCard(stats, t) {
@@ -102,7 +102,7 @@ export function renderStatsCard(stats, t) {
     { value: fmt(stats.publicRepos), label: "public repositories" },
     { value: fmt(stats.totalContributions), label: `contributions since ${stats.contributionsByYear[0]?.year ?? ""}` },
     { value: fmt(stats.languageCount), label: "languages in my repos" },
-    { value: fmt(stats.organizations), label: "organizations" },
+    { value: fmt(stats.contributionsByYear.length), label: "years contributing" },
   ];
   const gap = 16;
   const tileW = (inner - gap * (kpis.length - 1)) / kpis.length;

@@ -65,7 +65,6 @@ async function fetchProfile() {
       `query($login: String!, $after: String) {
         user(login: $login) {
           createdAt
-          organizations(first: 1) { totalCount }
           repositories(first: 100, after: $after, privacy: PUBLIC, isFork: false,
                        ownerAffiliations: OWNER, orderBy: { field: PUSHED_AT, direction: DESC }) {
             pageInfo { hasNextPage endCursor }
@@ -79,7 +78,7 @@ async function fetchProfile() {
     repos.push(...user.repositories.nodes.filter((r) => !r.isPrivate));
     after = user.repositories.pageInfo.hasNextPage ? user.repositories.pageInfo.endCursor : null;
   } while (after);
-  return { createdAt: user.createdAt, organizations: user.organizations.totalCount, repos };
+  return { createdAt: user.createdAt, repos };
 }
 
 async function fetchContributionsByYear(createdAt) {
@@ -190,7 +189,6 @@ const stats = {
   publicRepos: ownRepos.length,
   totalContributions: contributionsByYear.reduce((sum, y) => sum + y.total, 0),
   languageCount: languages.distinct,
-  organizations: profile.organizations,
   contributionsByYear,
 };
 await writeThemed("assets/stats", (t) => renderStatsCard(stats, t));

@@ -1,0 +1,47 @@
+{
+  "login": "Casterrr",
+  "featured": [
+    {
+      "repo": "Projeto-Ifal-Budokan/budokan-fe",
+      "title": "Budokan",
+      "description": "Website and student portal for a martial arts school, built in my degree's integrative project. Next.js, TanStack Query and shadcn/ui on top of an Express + Drizzle API."
+    },
+    {
+      "repo": "Casterrr/full-stack-technical-challenge",
+      "title": "Alagoas Education Data",
+      "description": "Imports, validates and analyzes educational datasets from Alagoas: CSV processing, REST API with Prisma, and a dashboard with filters, rankings and time series."
+    },
+    {
+      "repo": "Casterrr/rentx-node-ignite",
+      "title": "Rentx",
+      "language": "TypeScript",
+      "description": "Car rental API following SOLID: Express, TypeScript, PostgreSQL, TypeORM, Docker, JWT auth, Swagger docs and tests with Jest."
+    },
+    {
+      "repo": "Casterrr/ignews",
+      "title": "Ignews",
+      "description": "News blog about the React world with paid subscriptions: Next.js, Stripe, FaunaDB, Prismic CMS, SASS and tests with Jest + Testing Library."
+    },
+    {
+      "repo": "Casterrr/dashgo",
+      "title": "Dashgo",
+      "description": "Responsive admin dashboard with charts: Next.js, Chakra UI, React Query, React Hook Form, Yup and MirageJS."
+    },
+    {
+      "repo": "Casterrr/BeTheHero",
+      "title": "Be The Hero",
+      "description": "Connects NGOs with people who want to help: Node.js + Knex API, React web app and a React Native (Expo) mobile app."
+    }
+  ],
+  "contributions": {
+    "since": 2020
+  },
+  "recent": {
+    "count": 5,
+    "exclude": ["Casterrr"]
+  },
+  "languages": {
+    "count": 6,
+    "exclude": []
+  }
+}

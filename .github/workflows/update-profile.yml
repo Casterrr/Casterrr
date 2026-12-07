@@ -1,0 +1,50 @@
+name: Update profile README
+
+on:
+  schedule:
+    - cron: "17 6 * * *" # every day at 06:17 UTC (03:17 in Maceió)
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - profile.config.json
+      - scripts/**
+      - .github/workflows/update-profile.yml
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-profile
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+
+      - name: Generate cards and README blocks
+        run: node scripts/update-profile.mjs
+        env:
+          # Optional: a fine-grained token of yours (no permissions needed) also
+          # counts contributions to private repositories. Without it, the
+          # numbers are the ones anyone can see on your profile.
+          PROFILE_TOKEN: ${{ secrets.PROFILE_TOKEN }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Commit changes
+        run: |
+          if [ -z "$(git status --porcelain)" ]; then
+            echo "Nothing changed."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "chore: refresh profile README"
+          git push

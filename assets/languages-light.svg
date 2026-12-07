@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="170" viewBox="0 0 840 170" role="img" aria-label="Most used languages">
+  <title>Most used languages</title>
+  <style>text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; }</style>
+  <rect x="0.5" y="0.5" width="839" height="169" rx="12" fill="#ffffff" stroke="#d0d7de"/>
+  <text x="28" y="44" font-size="18" font-weight="600" fill="#1f2328">Most used languages</text>
+  <text x="812" y="44" font-size="13" fill="#59636e" text-anchor="end">main language of 66 public repositories</text>
+  <defs><clipPath id="bar"><rect x="28" y="64" width="784" height="12" rx="6"/></clipPath></defs>
+  <g clip-path="url(#bar)">
+    <rect x="28.00" y="64" width="332.61" height="12" fill="#3178c6"/>
+    <rect x="360.61" y="64" width="190.06" height="12" fill="#f1e05a"/>
+    <rect x="550.67" y="64" width="71.27" height="12" fill="#e34c26"/>
+    <rect x="621.94" y="64" width="71.27" height="12" fill="#b07219"/>
+    <rect x="693.21" y="64" width="71.27" height="12" fill="#3572A5"/>
+    <rect x="764.48" y="64" width="23.76" height="12" fill="#663399"/>
+    <rect x="788.24" y="64" width="23.76" height="12" fill="#8b949e"/>
+  </g>
+  <circle cx="34" cy="106" r="6" fill="#3178c6"/>
+  <text x="46" y="110" font-size="13" fill="#1f2328">TypeScript<tspan fill="#59636e"> 42.4%</tspan></text>
+  <circle cx="230" cy="106" r="6" fill="#f1e05a"/>
+  <text x="242" y="110" font-size="13" fill="#1f2328">JavaScript<tspan fill="#59636e"> 24.2%</tspan></text>
+  <circle cx="426" cy="106" r="6" fill="#e34c26"/>
+  <text x="438" y="110" font-size="13" fill="#1f2328">HTML<tspan fill="#59636e"> 9.1%</tspan></text>
+  <circle cx="622" cy="106" r="6" fill="#b07219"/>
+  <text x="634" y="110" font-size="13" fill="#1f2328">Java<tspan fill="#59636e"> 9.1%</tspan></text>
+  <circle cx="34" cy="134" r="6" fill="#3572A5"/>
+  <text x="46" y="138" font-size="13" fill="#1f2328">Python<tspan fill="#59636e"> 9.1%</tspan></text>
+  <circle cx="230" cy="134" r="6" fill="#663399"/>
+  <text x="242" y="138" font-size="13" fill="#1f2328">CSS<tspan fill="#59636e"> 3.0%</tspan></text>
+  <circle cx="426" cy="134" r="6" fill="#8b949e"/>
+  <text x="438" y="138" font-size="13" fill="#1f2328">Other<tspan fill="#59636e"> 3.0%</tspan></text>
+</svg>

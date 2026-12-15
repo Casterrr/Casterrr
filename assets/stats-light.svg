@@ -8,7 +8,7 @@
   <text x="44" y="101" font-size="26" font-weight="700" fill="#1f2328">70</text>
   <text x="44" y="125" font-size="12" fill="#59636e">public repositories</text>
   <rect x="228" y="64" width="184" height="76" rx="8" fill="#f6f8fa" stroke="#d0d7de"/>
-  <text x="244" y="101" font-size="26" font-weight="700" fill="#1f2328">853</text>
+  <text x="244" y="101" font-size="26" font-weight="700" fill="#1f2328">1,016</text>
   <text x="244" y="125" font-size="12" fill="#59636e">contributions since 2020</text>
   <rect x="428" y="64" width="184" height="76" rx="8" fill="#f6f8fa" stroke="#d0d7de"/>
   <text x="444" y="101" font-size="26" font-weight="700" fill="#1f2328">8</text>
@@ -36,7 +36,7 @@
   <rect x="616.0" y="208" width="56.0" height="78" rx="4" fill="#1a7f37"/>
   <text x="644.0" y="201" font-size="12" font-weight="600" fill="#1f2328" text-anchor="middle">349</text>
   <text x="644.0" y="306" font-size="12" fill="#59636e" text-anchor="middle">2025</text>
-  <rect x="728.0" y="270" width="56.0" height="16" rx="4" fill="#1a7f37"/>
-  <text x="756.0" y="263" font-size="12" font-weight="600" fill="#1f2328" text-anchor="middle">71</text>
+  <rect x="728.0" y="234" width="56.0" height="52" rx="4" fill="#1a7f37"/>
+  <text x="756.0" y="227" font-size="12" font-weight="600" fill="#1f2328" text-anchor="middle">234</text>
   <text x="756.0" y="306" font-size="12" fill="#59636e" text-anchor="middle">2026</text>
 </svg>
